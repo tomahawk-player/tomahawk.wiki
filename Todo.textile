@@ -1,8 +1,8 @@
 h3. Must be fixed before release
 * AAC decoder
 * liblastfm on Windows
-* Merge things with same artist / album / track names into one query
-* Artist-only collapsed view
+* Merge things with same artist / album / track names into one query (in progress)
+* Artist-only collapsed view (in progress)
 * Highlight playlist items in sidebar when hovering them during drag & drop
 * Make drag & drop display a transparent image while dragging
 * Don't let the AudioControls resize our main window
