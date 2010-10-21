@@ -1,1 +1,3 @@
-Welcome to the tomahawk wiki!
+[[ToDo]] list
+[[Ideas]]
+[[Design Challenges]]
