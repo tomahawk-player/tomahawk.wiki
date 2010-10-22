@@ -10,6 +10,8 @@ h3. Must be fixed before release
 * Sources are not always going offline reliably (even tho they really are offline)
 * [OSX] Crashes when shutting down after having played anything
 * Duplicate playlist issue (http://pastebin.ca/1908580 & http://pastebin.com/71nHuPw2 as well as Johan's log files)
+* Fix artist stats in topbar
+* Update playlists when new revision available
 
 h3. Maybes
 * -[OSX] Make mainwindow movable when clicking and dragging the toolbar-
