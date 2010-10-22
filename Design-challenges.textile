@@ -1,0 +1,3 @@
+* Finding the currently playing track in a huge playlist ("jump to current track" button?)
+* Loading playlists / collections & toggling sources' state
+* Welcome screen which introduces the user to the most common tasks
