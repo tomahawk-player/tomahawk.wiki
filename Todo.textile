@@ -1,5 +1,4 @@
 h3. Must be fixed before release
-* Fix drag n drop behaviour for playlists (drop on empty space in sidebar and the operation restarts magically)
 * Fix automatic track progression in AudioEngine (sometimes hangs at the end of a track)
 * AAC decoder
 * liblastfm on Windows
@@ -23,6 +22,7 @@ h3. Won't happen
 ---
 
 h3. Done already
+* -Fix drag n drop behaviour for playlists (drop on empty space in sidebar and the operation restarts magically)-
 * -Make drag & drop display a transparent image while dragging-
 * -Don't use a QVariantMap to store Query/Result's internal data-
 * -[OSX] Make mainwindow movable when clicking and dragging the toolbar-
