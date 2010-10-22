@@ -1,4 +1,6 @@
 h3. Must be fixed before release
+* Fix drag n drop behaviour for playlists (drop on empty space in sidebar and the operation restarts magically)
+* Fix automatic track progression in AudioEngine (sometimes hangs at the end of a track)
 * AAC decoder
 * liblastfm on Windows
 * Merge things with same artist / album / track names into one query (in progress)
