@@ -4,7 +4,7 @@ h3. Must be fixed before release
 * Merge things with same artist / album / track names into one query (in progress)
 * Artist-only collapsed view (in progress)
 * Highlight playlist items in sidebar when hovering them during drag & drop
-* Make drag & drop display a transparent image while dragging
+* -Make drag & drop display a transparent image while dragging-
 * Don't let the AudioControls resize our main window
 * If a connection fails, set an error on BufferIODevice and make AudioEngine check for it
 * Sources are not always going offline reliably (even tho they really are offline)
