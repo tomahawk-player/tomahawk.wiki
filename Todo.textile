@@ -4,7 +4,6 @@ h3. Must be fixed before release
 * liblastfm on Windows
 * Merge things with same artist / album / track names into one query (in progress)
 * Artist-only collapsed view (in progress)
-* Highlight playlist items in sidebar when hovering them during drag & drop
 * Don't let the AudioControls resize our main window
 * If a connection fails, set an error on BufferIODevice and make AudioEngine check for it
 * Sources are not always going offline reliably (even tho they really are offline)
@@ -22,6 +21,7 @@ h3. Won't happen
 ---
 
 h3. Done already
+* -Highlight playlist items in sidebar when hovering them during drag & drop-
 * -Fix drag n drop behaviour for playlists (drop on empty space in sidebar and the operation restarts magically)-
 * -Make drag & drop display a transparent image while dragging-
 * -Don't use a QVariantMap to store Query/Result's internal data-
