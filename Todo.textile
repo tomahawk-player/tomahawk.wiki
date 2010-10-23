@@ -1,6 +1,5 @@
 h3. Must be fixed before release
 * Fix automatic track progression in AudioEngine (sometimes hangs at the end of a track)
-* AAC decoder
 * liblastfm on Windows
 * Merge things with same artist / album / track names into one query (in progress)
 * Artist-only collapsed view (in progress)
@@ -12,6 +11,7 @@ h3. Must be fixed before release
 * Fix artist stats in topbar
 
 h3. Maybes
+* AAC decoder
 * Keep current transcoder in memory if we keep using it for the next track
 * Keep reading from input source and decoding till we receive the first batch of PCM data
 * Do a proper diff-merge when a new playlist revision is available (instead of reloading the entire playlist)
