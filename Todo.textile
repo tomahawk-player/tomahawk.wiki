@@ -49,7 +49,6 @@ h3. AudioEngine
 
 h3. Playlists
 * Testing playlist loading / storing API
-* Don't pipe the current stats through the ProxyModel, but directly connect the current PlaylistModel to the TopBar
 
 h3. Networky
 * Bandwidth management - know when a peer has no upstream, and grey-out tracks so you can't try and stream from them
