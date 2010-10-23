@@ -11,6 +11,7 @@ h3. Must be fixed before release
 * Duplicate playlist issue (http://pastebin.ca/1908580 & http://pastebin.com/71nHuPw2 as well as Johan's log files)
 * Fix artist stats in topbar
 * Update playlists when new revision available
+* Don't accept drops in collection model
 
 h3. Maybes
 * Keep current transcoder in memory if we keep using it for the next track
