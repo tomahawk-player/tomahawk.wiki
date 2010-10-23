@@ -11,7 +11,6 @@ h3. Must be fixed before release
 * Duplicate playlist issue (http://pastebin.ca/1908580 & http://pastebin.com/71nHuPw2 as well as Johan's log files)
 * Fix artist stats in topbar
 * Update playlists when new revision available
-* Don't accept drops in collection model
 
 h3. Maybes
 * Keep current transcoder in memory if we keep using it for the next track
@@ -22,6 +21,7 @@ h3. Won't happen
 ---
 
 h3. Done already
+* -Don't accept drops in collection view-
 * -Highlight playlist items in sidebar when hovering them during drag & drop-
 * -Fix drag n drop behaviour for playlists (drop on empty space in sidebar and the operation restarts magically)-
 * -Make drag & drop display a transparent image while dragging-
