@@ -10,17 +10,18 @@ h3. Must be fixed before release
 * [OSX] Crashes when shutting down after having played anything
 * Duplicate playlist issue (http://pastebin.ca/1908580 & http://pastebin.com/71nHuPw2 as well as Johan's log files)
 * Fix artist stats in topbar
-* Update playlists when new revision available
 
 h3. Maybes
 * Keep current transcoder in memory if we keep using it for the next track
 * Keep reading from input source and decoding till we receive the first batch of PCM data
+* Do a proper diff-merge when a new playlist revision is available (instead of reloading the entire playlist)
 
 h3. Won't happen
 
 ---
 
 h3. Done already
+* -Update playlists when new revision available-
 * -Don't accept drops in collection view-
 * -Highlight playlist items in sidebar when hovering them during drag & drop-
 * -Fix drag n drop behaviour for playlists (drop on empty space in sidebar and the operation restarts magically)-
