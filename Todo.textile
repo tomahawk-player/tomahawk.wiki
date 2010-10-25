@@ -12,7 +12,6 @@ h3. Must be fixed before release
 
 h3. Maybes
 * AAC decoder
-* Keep current transcoder in memory if we keep using it for the next track
 * Keep reading from input source and decoding till we receive the first batch of PCM data
 * Do a proper diff-merge when a new playlist revision is available (instead of reloading the entire playlist)
 
@@ -29,6 +28,7 @@ h3. Done already
 * -Don't use a QVariantMap to store Query/Result's internal data-
 * -[OSX] Make mainwindow movable when clicking and dragging the toolbar-
 * -Subclass QSettings, providing convenience methods like isFirstRun()-
+* -Keep current transcoder in memory if we keep using it for the next track-
 
 h3. General
 * Refactor for more powerful plugin API 
