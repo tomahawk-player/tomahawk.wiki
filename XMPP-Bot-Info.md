@@ -15,10 +15,10 @@ The setup:
 
 First, in .config/Tomahawk/Player.conf, add a [xmppBot] section. jid and password are required; server and port are not (it will attempt to use SRV lookups if these are not set).
 
-[xmppBot]
+'[xmppBot]
 jid=properjid@someserver.net
 password=thisIsNotMyPassword
 server=optional
-port=optional
+port=optional'
 
 Note that this may not work with Google Talk yet. I noticed in the source that there is some wonky workaround for the main XMPP binding for Tomahawk, and I'm not sure what it's doing -- so I may not have replicated it properly. It should work with all standards-conforming XMPP servers though.
