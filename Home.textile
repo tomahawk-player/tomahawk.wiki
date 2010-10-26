@@ -1,3 +1,4 @@
 [[ToDo]] list
 [[Ideas]]
 [[Design Challenges]]
+[[XMPP Bot Info]]
