@@ -9,6 +9,7 @@ h3. Must be fixed before release
 * [OSX] Crashes when shutting down after having played anything
 * Duplicate playlist issue (http://pastebin.ca/1908580 & http://pastebin.com/71nHuPw2 as well as Johan's log files)
 * Fix artist stats in topbar
+* Topbar stats need updating when the user removes tracks from a playlist
 
 h3. Maybes
 * AAC decoder
