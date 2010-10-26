@@ -10,6 +10,7 @@ h3. Must be fixed before release
 * Duplicate playlist issue (http://pastebin.ca/1908580 & http://pastebin.com/71nHuPw2 as well as Johan's log files)
 * Fix artist stats in topbar
 * Topbar stats need updating when the user removes tracks from a playlist
+* Don't allow changes to remote playlists
 
 h3. Maybes
 * AAC decoder
