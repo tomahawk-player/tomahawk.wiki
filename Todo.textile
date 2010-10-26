@@ -39,6 +39,7 @@ h3. General
 
 h3. User Interface
 * Display user pics from Jabber if available (in progress)
+* Image cache class for covers / avatars
 
 h3. Database
 * Allow parallel execution of multiple read-only queries
