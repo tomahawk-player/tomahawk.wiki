@@ -38,7 +38,7 @@ h3. General
 * Make MusicScanner a singleton and hook it up to the local source_ptr for status reports
 
 h3. User Interface
-* Display user pics from Jabber if available 
+* Display user pics from Jabber if available (in progress)
 
 h3. Database
 * Allow parallel execution of multiple read-only queries
