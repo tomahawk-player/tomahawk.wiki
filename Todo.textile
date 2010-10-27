@@ -1,5 +1,4 @@
 h3. Must be fixed before release
-* Fix automatic track progression in AudioEngine (sometimes hangs at the end of a track)
 * liblastfm on Windows
 * Merge things with same artist / album / track names into one query (in progress)
 * Artist-only collapsed view (in progress)
@@ -31,6 +30,7 @@ h3. Done already
 * -Subclass QSettings, providing convenience methods like isFirstRun()-
 * -Keep current transcoder in memory if we keep using it for the next track-
 * -Don't allow changes to remote playlists-
+* -Fix automatic track progression in AudioEngine (sometimes hangs at the end of a track)-
 
 h3. General
 * Refactor for more powerful plugin API 
