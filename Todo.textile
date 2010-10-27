@@ -3,7 +3,6 @@ h3. Must be fixed before release
 * Don't let the AudioControls resize our main window
 * If a connection fails, set an error on BufferIODevice and make AudioEngine check for it
 * Sources are not always going offline reliably (even tho they really are offline)
-* [OSX] Crashes when shutting down after having played anything
 * Fix artist stats in topbar
 * Topbar stats need updating when the user removes tracks from a playlist
 
@@ -15,11 +14,10 @@ h3. Maybes
 * Do a proper diff-merge when a new playlist revision is available (instead of reloading the entire playlist)
 
 h3. Needs verification
-* Duplicate playlist issue (http://pastebin.ca/1908580 & http://pastebin.com/71nHuPw2 as well as Johan's log files) (FIXED?)
-
+* -Duplicate playlist issue-
+* -[OSX] Crashes when shutting down after having played anything-
 
 ---
-
 
 h3. Done already
 * -Update playlists when new revision available-
