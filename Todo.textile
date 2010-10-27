@@ -1,16 +1,16 @@
 h3. Must be fixed before release
 * liblastfm on Windows
-* Merge things with same artist / album / track names into one query (in progress)
-* Artist-only collapsed view (in progress)
 * Don't let the AudioControls resize our main window
 * If a connection fails, set an error on BufferIODevice and make AudioEngine check for it
 * Sources are not always going offline reliably (even tho they really are offline)
 * [OSX] Crashes when shutting down after having played anything
-* Duplicate playlist issue (http://pastebin.ca/1908580 & http://pastebin.com/71nHuPw2 as well as Johan's log files)
+* Duplicate playlist issue (http://pastebin.ca/1908580 & http://pastebin.com/71nHuPw2 as well as Johan's log files) (FIXED?)
 * Fix artist stats in topbar
 * Topbar stats need updating when the user removes tracks from a playlist
 
 h3. Maybes
+* Merge things with same artist / album / track names into one query (in progress)
+* Artist-only collapsed view (in progress)
 * AAC decoder
 * Keep reading from input source and decoding till we receive the first batch of PCM data
 * Do a proper diff-merge when a new playlist revision is available (instead of reloading the entire playlist)
