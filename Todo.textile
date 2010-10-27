@@ -7,6 +7,7 @@ h3. Must be fixed before release
 * Duplicate playlist issue (http://pastebin.ca/1908580 & http://pastebin.com/71nHuPw2 as well as Johan's log files) (FIXED?)
 * Fix artist stats in topbar
 * Topbar stats need updating when the user removes tracks from a playlist
+* Rename playlists (in progress)
 
 h3. Maybes
 * Merge things with same artist / album / track names into one query (in progress)
