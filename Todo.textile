@@ -5,6 +5,7 @@ h3. Must be fixed before release
 * Sources are not always going offline reliably (even tho they really are offline)
 * Fix artist stats in topbar
 * Topbar stats need updating when the user removes tracks from a playlist
+* Remove orphaned files from database after scanning (in progress)
 
 h3. Maybes
 * Merge things with same artist / album / track names into one query (in progress)
