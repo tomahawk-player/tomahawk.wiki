@@ -1,4 +1,4 @@
-h3. Building a Windows binary on OpenSuse 11.3
+## Building a Windows binary on OpenSuse 11.3
 
 Add the following repositories so you can install the mingw32 cross compiler toolchain and a few other required dependencies.
 
