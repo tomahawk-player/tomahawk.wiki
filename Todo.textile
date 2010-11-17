@@ -1,6 +1,4 @@
 h3. Must be fixed before release
-* liblastfm on Windows
-* Fix artist stats in topbar
 
 h3. Maybes
 * Merge things with same artist / album / track names into one query (in progress)
@@ -12,6 +10,7 @@ h3. Maybes
 h3. Needs verification
 * -Duplicate playlist issue-
 * -[OSX] Crashes when shutting down after having played anything-
+* -liblastfm on Windows-
 
 ---
 
