@@ -1,4 +1,7 @@
 [[ToDo]] list
 [[Ideas]]
 [[Design Challenges]]
+
+[[Building Tomahawk]]
+
 [[XMPP Bot Info]]
