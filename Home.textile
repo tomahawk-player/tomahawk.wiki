@@ -1,9 +1,9 @@
 [[ToDo]] list
-[[Ideas]]
 [[Design Challenges]]
 
-[[Building Tomahawk]]
+[[Ideas]]
+[[MusicHackDay ideas]]
 
+[[Building Tomahawk]]
 [[XMPP Bot Info]]
 
-[[MusicHackDay ideas]]
