@@ -14,3 +14,4 @@ h3. ToDos for a public release
 * Fix margin around sidebar on OS/X.
 * Fix crash when deleting automatic playlists / station.
 * Fix self-resizing columns in playlist / collection & set reasonable default values.
+* Fix adding friends in jabber
