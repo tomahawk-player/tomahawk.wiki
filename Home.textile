@@ -1,3 +1,5 @@
+See Wiki at "http://wiki.gettomahawk.com/":http://wiki.gettomahawk.com/wiki/Main_Page
+
 [[ToDo]] list
 [[Design Challenges]]
 
