@@ -6,7 +6,6 @@ h3. ToDos for a public release
 
 * Create a background image for the DMG on OS/X.
 * Fix homepage menu (being logged in it shows a weird menu on top).
-* Fix typos on homepage (e.g. Tomahak).
 
 * Filter is not being reset after switching to a different playlist / collection.
 * Painting the blue now playing frame is broken when there's a horizontal scrollbar.
