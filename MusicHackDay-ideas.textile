@@ -1,3 +1,0 @@
-h3. Fun ideas
-
-* Send playlists or current view to Roku/MOG for instant playability.
