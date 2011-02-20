@@ -1,4 +1,4 @@
-See Wiki at "http://wiki.gettomahawk.com/":http://wiki.gettomahawk.com/wiki/Main_Page
+See Wiki at "http://tomahawk-player.org/mediawiki/":http://tomahawk-player.org/mediawiki/
 
 [[ToDo]] list
 [[Design Challenges]]
