@@ -49,7 +49,8 @@ Currently only The Echo Nest is supported. Below are the parameters required:
 
      type= echonest required
      title= the title of the playlist
-     At least one of 'artist', 'artist_limitto', or 'description' parameter is needed. A single playlist cannot mix artist, artist_limitto, and description elements--one or more of one type only are required.
+     
+At least one of 'artist', 'artist_limitto', or 'description' parameter is needed. A single playlist cannot mix artist, artist_limitto, and description elements--one or more of one type only are required.
 artist= Tracks similar to the given artist, e.g. "Foo Fighters"
 artist_limitto= Tracks only by the given artist, e.g. "Foo Fighters"
 description= Genre or similar description, for example "indie" "rap" "70s slowcore fubar"
