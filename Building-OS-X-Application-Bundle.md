@@ -21,7 +21,7 @@
     export PATH=/usr/local/opt/qt5/bin:$PATH
     cmake -DBUILD_WITH_QT4=OFF -DPC_ECHONEST_VERSION=2.3.0 ..
     make
-   open tomahawk.app
+    open tomahawk.app
 
 # Troubleshooting
 
@@ -62,7 +62,8 @@ Sometimes a new package gets added to Tomahawk's tap. To update the tap, untap t
 Application Database and Preferences
 
 In the case of a crash when nothing else seems to clear out a problem and the Tomahawk devs say it's ok to remove them, these are the paths to Tomahawk's database, cache and preferences.
-Database and Cache
+
+### Database and Cache
     ~/Library/Application Support/Tomahawk
-Preferences
+### Preferences
     ~/Library/Preferences/org.tomahawk-player.*
