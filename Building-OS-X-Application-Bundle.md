@@ -39,6 +39,7 @@ Some have reported success with building VLC on Yosemite by following these dire
 
 ## Updating Qt
 After updating to a newer Qt version, you need to run the following commands to compile and link the dependencies against the new Qt:
+
      cd /usr/local
      brew cleanup
      packages_using_qt=`brew uses --installed qt`
@@ -47,23 +48,26 @@ After updating to a newer Qt version, you need to run the following commands to 
      unset packages_using_qt
      cd tomahawk
      rm -rf build
+
 Then start again from creating the build directory.
 
 ## CMake Failed to Execute
 If you get 'Failed to execute: cmake' try again with a standard environment. For example the below.
-     brew install --env=std tomahawk-player/tomahawk/libechonest
+     
+    brew install --env=std tomahawk-player/tomahawk/libechonest
 
 ## Updating Homebrew Tap
 Sometimes a new package gets added to Tomahawk's tap. To update the tap, untap then tap again.
+
      brew untap tomahawk-player/tomahawkqt5
      brew tap tomahawk-player/tomahawkqt5
 
 ## Runtime Issues
-Application Database and Preferences
+### Application Database and Preferences
 
 In the case of a crash when nothing else seems to clear out a problem and the Tomahawk devs say it's ok to remove them, these are the paths to Tomahawk's database, cache and preferences.
 
-### Database and Cache
+#### Database and Cache
      ~/Library/Application Support/Tomahawk
-### Preferences
+#### Preferences
      ~/Library/Preferences/org.tomahawk-player.*
