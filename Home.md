@@ -1,2 +1,2 @@
 # How to Build Tomahawk
-[ArchLinux](/ArchLinux---Build-Instructions)
+* [ArchLinux](/tomahawk-player/tomahawk/wiki/ArchLinux---Build-Instructions)
