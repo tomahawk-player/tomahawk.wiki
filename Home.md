@@ -14,3 +14,4 @@
 * [Bug Reports](https://github.com/tomahawk-player/tomahawk/issues)
 * [IRC](irc://irc.freenode.net/tomahawk) - #tomahawk on Freenode
 * [Twitter](http://twitter.com/tomahawk)
+* [Web](http://tomahawk-player.org)
