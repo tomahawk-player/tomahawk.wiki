@@ -7,3 +7,10 @@
 
 # Localization
 * You can help by [localizing Tomahawk into your language](https://github.com/tomahawk-player/tomahawk/wiki/Localization-Guidelines)!
+
+# Support
+* [FAQ/Knowledge Base](https://tomahawk.uservoice.com/knowledgebase)
+* [Feature Requests](https://tomahawk.uservoice.com/forums/224204-feature-requests)
+* [Bug Reports](https://github.com/tomahawk-player/tomahawk/issues)
+* [IRC](irc://irc.freenode.net/tomahawk) - #tomahawk on Freenode
+* [Twitter](http://twitter.com/tomahawk)
