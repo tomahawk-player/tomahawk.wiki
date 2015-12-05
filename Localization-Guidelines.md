@@ -1,5 +1,5 @@
 # Transifex
-Simply translate online using Transifex (recommended for most users): https://web.archive.org/web/20121213024605/https://www.transifex.net/projects/p/tomahawk/.
+Simply translate online using Transifex (recommended for most users): https://www.transifex.net/projects/p/tomahawk/.
 
 # Qt Linguist
 
