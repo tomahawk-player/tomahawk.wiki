@@ -4,7 +4,7 @@
     brew install git
     brew update
     brew tap tomahawk-player/tomahawkqt5
-     brew install qtkeychain
+    brew install qtkeychain
     brew install tomahawk-player/tomahawkqt5/qca --with-qt5 --without-qt
     brew install --HEAD lucenepp --c++11
     brew install jreen
@@ -12,6 +12,7 @@
     brew install --HEAD vlc
     brew install --HEAD tomahawk-player/tomahawkqt5/quazip
     brew install --HEAD tomahawk-player/tomahawkqt5/liblastfm
+    brew install extracmakemodules
     brew install `brew deps tomahawk`
 
 # Compiling Tomahawk
