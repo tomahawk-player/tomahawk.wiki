@@ -12,7 +12,7 @@
     brew install vlc
     brew install --HEAD tomahawk-player/tomahawkqt5/quazip
     brew install --HEAD tomahawk-player/tomahawkqt5/liblastfm
-    brew install extracmakemodules
+    brew install --HEAD extracmakemodules
     brew install `brew deps tomahawk`
 
 # Compiling Tomahawk
