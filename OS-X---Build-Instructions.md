@@ -9,7 +9,7 @@
     brew install --HEAD lucenepp --c++11
     brew install jreen
     brew install --HEAD websocketpp
-    brew install --HEAD vlc
+    brew install vlc
     brew install --HEAD tomahawk-player/tomahawkqt5/quazip
     brew install --HEAD tomahawk-player/tomahawkqt5/liblastfm
     brew install extracmakemodules
