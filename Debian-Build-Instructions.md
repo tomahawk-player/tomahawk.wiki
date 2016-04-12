@@ -39,5 +39,7 @@ else if using Qt5:
 
      cmake ..
 
+Finally build:
+
      make
      ./tomahawk
