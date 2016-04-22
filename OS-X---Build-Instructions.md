@@ -63,6 +63,10 @@ Sometimes a new package gets added to Tomahawk's tap. To update the tap, untap t
      brew untap tomahawk-player/tomahawkqt5
      brew tap tomahawk-player/tomahawkqt5
 
+##Missing QT5Webkit
+     brew install qt5webkit
+  **Warning: May take a long time to install**
+
 ## Runtime Issues
 ### Application Database and Preferences
 
