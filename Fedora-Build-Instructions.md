@@ -17,7 +17,7 @@ Finally, install the remaining dependencies:
 			vlc-devel taglib-devel lucene++-devel sparsehash-devel qca-devel attica-devel \
 			quazip-devel liblastfm-devel qtkeychain-devel qca-qt5-devel qtkeychain-qt5-devel \
 			liblastfm-qt5-devel quazip-qt5-devel kf5-attica-devel websocketpp-devel gnutls-devel \
-			openssl-devel libechonest-devel websocketpp-devel \
+			openssl-devel libechonest-devel websocketpp-devel
 
 ### Optional Dependencies
 
